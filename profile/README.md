@@ -1,80 +1,103 @@
 <div align="center">
 
-<br>
+<img src="./assets/hero.svg" alt="Steward — open-source church operations, built to last." width="100%" />
 
-# Steward
+<br /><br />
 
-### Open-source church operations, built to last.
-
-<br>
-
-*Free forever for self-hosted. Built with care for the people who run the mission.*
-
-<br>
+<a href="https://github.com/24Skater/StewardChMS"><img src="https://img.shields.io/badge/self--hosted-free_forever-E8B847?style=for-the-badge&labelColor=0D1B2E" alt="Self-hosted, free forever" /></a>
+<a href="#get-started"><img src="https://img.shields.io/badge/docker-compose_up-E8B847?style=for-the-badge&logo=docker&logoColor=E8B847&labelColor=0D1B2E" alt="Runs with docker compose" /></a>
+<a href="https://github.com/24Skater/steward-brand"><img src="https://img.shields.io/badge/one-design_system-E8B847?style=for-the-badge&labelColor=0D1B2E" alt="One shared design system" /></a>
 
 </div>
 
----
+<br />
 
-## The Steward Family
+<img src="./assets/divider-family.svg" alt="The family" width="100%" />
 
-| App | What it does | License |
-|-----|-------------|---------|
-| [**Steward · Congregation**](https://github.com/24Skater/StewardChMS) | Church management — members, giving, events, worship, check-in | AGPL-3.0 |
-| [**Steward · Register**](https://github.com/24Skater/stewardpos) | Point of sale for church bookstores and ministry retail | AGPL-3.0 |
-| [**Steward · Table**](https://github.com/24Skater/steward-table) | Order fulfillment for tamale sales, pupusa fundraisers, and ministry food events | AGPL-3.0 |
-| [**Steward · VBS**](https://github.com/24Skater/vbs-app) | Vacation Bible School — registration, check-in, and attendance | AGPL-3.0 |
-| [**steward-brand**](https://github.com/24Skater/steward-brand) | Shared design system — tokens, components, and icons | MIT |
+<div align="center">
+<table>
+  <tr>
+    <td><a href="https://github.com/24Skater/StewardChMS"><img src="./assets/card-congregation.svg" alt="Steward Congregation: members, giving, events, worship and check-in" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/stewardpos"><img src="./assets/card-register.svg" alt="Steward Register: point of sale for bookstores and ministry retail" width="400" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/24Skater/steward-table"><img src="./assets/card-table.svg" alt="Steward Table: orders for tamale sales and ministry food fundraisers" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/StewardVBS"><img src="./assets/card-vbs.svg" alt="Steward VBS: Vacation Bible School sign-up, check-in and attendance" width="400" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/24Skater/steward-display"><img src="./assets/card-display.svg" alt="Steward Display: lobby screens, announcements and church signage" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/steward-brand"><img src="./assets/card-brand.svg" alt="Steward Brand: shared tokens, components and icons for every app" width="400" /></a></td>
+  </tr>
+</table>
+</div>
 
----
+<br />
 
-## Our Philosophy
+<img src="./assets/divider-why.svg" alt="Why Steward" width="100%" />
 
-Church software should feel like a calm, capable teammate — not enterprise software that needs an IT department.
+<img src="./assets/pillars.svg" alt="Three commitments: your data stays yours, no platform fees, open source always." width="100%" />
 
-Every Steward app is built around three commitments:
+<br />
 
-1. **Your data stays yours.** Self-host everything. Bring your own database, your own Stripe keys, your own email provider.
-2. **No platform fees.** When your congregation pays for tamales or donations, every dollar goes to your ministry.
-3. **Open source, always.** Audit the code, fork it, run it forever. The AGPL license ensures no one can lock you in.
+> [!NOTE]
+> Church software should feel like a calm, capable teammate, not enterprise software that needs an IT department.
 
----
+```mermaid
+flowchart LR
+    brand(["🎨 steward-brand<br/>tokens · components · icons"])
+    brand --> chms["⛪ Congregation"]
+    brand --> pos["🧾 Register"]
+    brand --> table["🍲 Table"]
+    brand --> vbs["☀️ VBS"]
+    brand --> display["🖥️ Display"]
+    chms & pos & table & vbs & display --> you[("🔐 Your server<br/>your database · your keys")]
 
-## Getting Started
+    classDef gold fill:#0D1B2E,stroke:#E8B847,color:#F8F4EA,stroke-width:2px
+    classDef home fill:#E8B847,stroke:#0D1B2E,color:#0D1B2E,stroke-width:2px
+    class brand,chms,pos,table,vbs,display gold
+    class you home
+```
 
-Each app has its own quickstart in its README. The typical setup for any Steward app:
+<br />
+
+<a id="get-started"></a>
+<img src="./assets/divider-start.svg" alt="Get started" width="100%" />
+
+Every Steward app installs the same way. Pick one from the family above and:
 
 ```bash
 git clone https://github.com/24Skater/<app-name>.git
 cd <app-name>
-cp .env.example .env   # fill in your database URL and secrets
+cp .env.example .env   # add your database URL and secrets
 docker compose up -d
 ```
 
-For self-hosted upgrade instructions, see the [Upgrade Guide](https://github.com/24Skater/steward-brand/blob/main/UPGRADE.md).
+> [!TIP]
+> Each app's README has its own quickstart. When a new version comes out, follow the [Upgrade Guide](https://github.com/24Skater/steward-brand/blob/main/UPGRADE.md).
 
----
+<br />
 
-## Design System
+<img src="./assets/divider-build.svg" alt="Build with us" width="100%" />
 
-All Steward apps share a single design system: **[steward-brand](https://github.com/24Skater/steward-brand)**.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🐛 Fix a bug</h3>
+      Always welcome. No issue needed first, just open a pull request.
+    </td>
+    <td width="33%" valign="top">
+      <h3>✨ Add a feature</h3>
+      Open an issue first so we can talk it through before you build.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🎨 Match the look</h3>
+      Building a companion app? Use <a href="https://github.com/24Skater/steward-brand">steward-brand</a> and the <a href="https://github.com/24Skater/steward-brand/blob/main/MIGRATION.md">Migration Guide</a>.
+    </td>
+  </tr>
+</table>
 
-If you are building an integration, plugin, or companion app for the Steward ecosystem, you can use the same tokens and components to match the look and feel. See the [Migration Guide](https://github.com/24Skater/steward-brand/blob/main/MIGRATION.md) for integration instructions.
+<sub>Each repository's <code>CONTRIBUTING.md</code> has the details. For design system changes, see <a href="https://github.com/24Skater/steward-brand/blob/main/CONTRIBUTING.md">steward-brand's guide</a>.</sub>
 
----
+<br /><br />
 
-## Contributing
-
-We welcome contributions to any Steward app. See the `CONTRIBUTING.md` in each repository for the specifics. The short version:
-
-- Bug fixes are always welcome, no prior issue needed
-- New features: open an issue first to discuss
-- Design system changes: see [steward-brand CONTRIBUTING.md](https://github.com/24Skater/steward-brand/blob/main/CONTRIBUTING.md)
-
----
-
-<div align="center">
-
-*Built by volunteers, for volunteers. Maintained with care for the churches that depend on it.*
-
-</div>
+<img src="./assets/footer.svg" alt="Built by volunteers, for volunteers. Maintained with care for the churches that depend on it." width="100%" />
