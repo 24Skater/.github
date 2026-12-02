@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Steward — open-source church operations, built to last." width="100%" />
+<img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/hero.svg" alt="Steward — open-source church operations, built to last." width="100%" />
 
 <br /><br />
 
@@ -12,30 +12,30 @@
 
 <br />
 
-<img src="./assets/divider-family.svg" alt="The family" width="100%" />
+<img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/divider-family.svg" alt="The family" width="100%" />
 
 <div align="center">
 <table>
   <tr>
-    <td><a href="https://github.com/24Skater/StewardChMS"><img src="./assets/card-congregation.svg" alt="Steward Congregation: members, giving, events, worship and check-in" width="400" /></a></td>
-    <td><a href="https://github.com/24Skater/stewardpos"><img src="./assets/card-register.svg" alt="Steward Register: point of sale for bookstores and ministry retail" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/StewardChMS"><img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/card-congregation.svg" alt="Steward Congregation: members, giving, events, worship and check-in" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/stewardpos"><img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/card-register.svg" alt="Steward Register: point of sale for bookstores and ministry retail" width="400" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/24Skater/steward-table"><img src="./assets/card-table.svg" alt="Steward Table: orders for tamale sales and ministry food fundraisers" width="400" /></a></td>
-    <td><a href="https://github.com/24Skater/StewardVBS"><img src="./assets/card-vbs.svg" alt="Steward VBS: Vacation Bible School sign-up, check-in and attendance" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/steward-table"><img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/card-table.svg" alt="Steward Table: orders for tamale sales and ministry food fundraisers" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/StewardVBS"><img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/card-vbs.svg" alt="Steward VBS: Vacation Bible School sign-up, check-in and attendance" width="400" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/24Skater/steward-display"><img src="./assets/card-display.svg" alt="Steward Display: lobby screens, announcements and church signage" width="400" /></a></td>
-    <td><a href="https://github.com/24Skater/steward-brand"><img src="./assets/card-brand.svg" alt="Steward Brand: shared tokens, components and icons for every app" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/steward-display"><img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/card-display.svg" alt="Steward Display: lobby screens, announcements and church signage" width="400" /></a></td>
+    <td><a href="https://github.com/24Skater/steward-brand"><img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/card-brand.svg" alt="Steward Brand: shared tokens, components and icons for every app" width="400" /></a></td>
   </tr>
 </table>
 </div>
 
 <br />
 
-<img src="./assets/divider-why.svg" alt="Why Steward" width="100%" />
+<img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/divider-why.svg" alt="Why Steward" width="100%" />
 
-<img src="./assets/pillars.svg" alt="Three commitments: your data stays yours, no platform fees, open source always." width="100%" />
+<img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/pillars.svg" alt="Three commitments: your data stays yours, no platform fees, open source always." width="100%" />
 
 <br />
 
@@ -61,7 +61,7 @@ flowchart LR
 <br />
 
 <a id="get-started"></a>
-<img src="./assets/divider-start.svg" alt="Get started" width="100%" />
+<img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/divider-start.svg" alt="Get started" width="100%" />
 
 Every Steward app installs the same way. Pick one from the family above and:
 
@@ -77,7 +77,7 @@ docker compose up -d
 
 <br />
 
-<img src="./assets/divider-build.svg" alt="Build with us" width="100%" />
+<img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/divider-build.svg" alt="Build with us" width="100%" />
 
 <table>
   <tr>
@@ -100,4 +100,4 @@ docker compose up -d
 
 <br /><br />
 
-<img src="./assets/footer.svg" alt="Built by volunteers, for volunteers. Maintained with care for the churches that depend on it." width="100%" />
+<img src="https://raw.githubusercontent.com/24Skater/.github/main/profile/assets/footer.svg" alt="Built by volunteers, for volunteers. Maintained with care for the churches that depend on it." width="100%" />
